@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.5 on win32)" generated="2026-05-31T17:30:42.629620" rpa="false" schemaversion="5">
+<suite id="s1" name="Teste1" source="C:\amazon.browzer\teste1.robot">
+<test id="s1-t1" name="Caso teste exemplo" line="7">
+<kw name="Acessar a página da amazon" owner="resource1">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-31T17:30:44.031625" level="INFO">Opening browser 'Chrome' to base url 'https://www.amazon.com.br'.</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-31T17:30:44.031087" elapsed="10.803991"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-31T17:30:54.843208" elapsed="1.548530"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>0.5s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-05-31T17:30:56.392876" elapsed="0.003274"/>
+</kw>
+<status status="PASS" start="2026-05-31T17:30:44.028890" elapsed="12.367638"/>
+</kw>
+<kw name="Pesquisar por celulares" owner="resource1">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-31T17:30:56.425007" level="INFO">Typing text 'celulares' into text field 'id:twotabsearchtextbox'.</msg>
+<arg>locator=id:twotabsearchtextbox</arg>
+<arg>text=celulares</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-31T17:30:56.421642" elapsed="24.936670"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-31T17:31:21.364986" level="INFO">Clicking button 'id:nav-search-submit-button'.</msg>
+<arg>locator=id:nav-search-submit-button</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-31T17:31:21.362200" elapsed="7.626321"/>
+</kw>
+<status status="PASS" start="2026-05-31T17:30:56.420789" elapsed="32.731973"/>
+</kw>
+<kw name="Validar o resultado da pesquisa" owner="resource1">
+<kw name="Wait Until Page Contains" owner="SeleniumLibrary">
+<arg>text=Resultados</arg>
+<doc>Waits until ``text`` appears on the current page.</doc>
+<status status="PASS" start="2026-05-31T17:31:31.111412" elapsed="5.323818"/>
+</kw>
+<status status="PASS" start="2026-05-31T17:31:30.752974" elapsed="5.682603"/>
+</kw>
+<status status="PASS" start="2026-05-31T17:30:44.026551" elapsed="52.417460"/>
+</test>
+<doc>Teste Exemplo</doc>
+<status status="PASS" start="2026-05-31T17:30:42.633539" elapsed="53.865675"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Teste1" id="s1" pass="1" fail="0" skip="0">Teste1</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
